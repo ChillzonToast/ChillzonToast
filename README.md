@@ -26,4 +26,8 @@
     <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" height=30>
 </p>
 
-If you're looking for a chill guy with genuine interest in development, or to drink chai with -  ping me on [Discord](), my [Linkedin](), or if you're living under a rock [Gmail]().
+<p>If you're looking for a chill guy with genuine interest in development, or to drink chai with - ping me on
+<a href="https://discord.com/users/chillzontoast" target="_blank">Discord</a>, my
+<a href="https://www.linkedin.com/in/ibinu-jaleel-163000323/" target="_blank">LinkedIn</a>, or if you're living under a rock
+<a href="mailto:ibinujaleel6@gmail.com">Gmail</a>.
+</p>
