@@ -1,8 +1,8 @@
 <h1 align="center">Hey 👋, Ibinu here!</h1>
 <h3 align="center">Backend developer | UI/UX designer</h3>
-##### Undergrad student at National Institute of Technology Calicut, Kerala.
-##### Built some cool stuff, the most interesting are [RelayPoint](https://github.com/Binary-Boys-NITC/RelayPoint), [Netflix-X](https://github.com/ChillzonToast/netflix-x), [Bangalore Startups Map](https://github.com/ChillzonToast/Banglore-startups-map).
-##### Peeking into AI and DSA right now.
+### Undergrad student at National Institute of Technology Calicut, Kerala.
+## Built some cool stuff, the most interesting are [RelayPoint](https://github.com/Binary-Boys-NITC/RelayPoint), [Netflix-X](https://github.com/ChillzonToast/netflix-x), [Bangalore Startups Map](https://github.com/ChillzonToast/Banglore-startups-map).
+## Peeking into AI and DSA right now.
 <h1 align="center">Tech Stack</h1>
 <p align="center">
     <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" height=30>
@@ -22,4 +22,4 @@
     <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height=30>
     <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" height=30>
 </p>
-##### If you're looking for a chill guy with genuine interest in development, or to drink chai with -  ping me on [Discord](), my [Linkedin](), or if you're living under a rock [Gmail]().
+## If you're looking for a chill guy with genuine interest in development, or to drink chai with -  ping me on [Discord](), my [Linkedin](), or if you're living under a rock [Gmail]().
