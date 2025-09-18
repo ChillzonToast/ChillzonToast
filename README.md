@@ -25,4 +25,5 @@
     <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height=30>
     <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" height=30>
 </p>
-#### If you're looking for a chill guy with genuine interest in development, or to drink chai with -  ping me on [Discord](), my [Linkedin](), or if you're living under a rock [Gmail]().
+
+If you're looking for a chill guy with genuine interest in development, or to drink chai with -  ping me on [Discord](), my [Linkedin](), or if you're living under a rock [Gmail]().
