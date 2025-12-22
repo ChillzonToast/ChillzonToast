@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋, Ibinu here!</h1>
-<h3 align="center">Backend developer | UI/UX designer</h3>
+<h3 align="center">Backend developer | AI/ML Enthusiast</h3>
 <p align="center">Undergrad student at National Institute of Technology Calicut, Kerala.<br> Built some cool stuff, the most interesting are
     <a href="https://github.com/Binary-Boys-NITC/RelayPoint" target="_blank">RelayPoint</a>,
     <a href="https://github.com/ChillzonToast/netflix-x" target="_blank">Netflix-X</a>,
