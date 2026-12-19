@@ -1,33 +1,42 @@
-<h1 align="center">Hey 👋, Ibinu here!</h1>
-<h3 align="center">Backend developer | AI/ML Enthusiast</h3>
-<p align="center">Undergrad student at National Institute of Technology Calicut, Kerala.<br> Built some cool stuff, the most interesting are
-    <a href="https://github.com/Binary-Boys-NITC/RelayPoint" target="_blank">RelayPoint</a>,
-    <a href="https://github.com/ChillzonToast/netflix-x" target="_blank">Netflix-X</a>,
-    <a href="https://github.com/ChillzonToast/Banglore-startups-map" target="_blank">Bangalore Startups Map</a>. <br>
-    Peeking into AI and DSA right now.
-</p>
-<h1 align="center">Tech Stack</h1>
-<p align="center">
-    <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" height=30>
-    <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height=30>
-    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height=30>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height=30>
-</p>
-<p align="center">
-    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" height=30>
-    <img src="https://img.shields.io/badge/fastapi-109989?style=for-the-badge&logo=FASTAPI&logoColor=white" height=30>
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" height=30>
-</p>
-<p align="center">
-    <img src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height=30>
-    <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" height=30>
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height=30>
-    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height=30>
-    <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" height=30>
-</p>
+# Hey 👋, Ibinu here!
 
-<p>If you're looking for a chill guy with genuine interest in development, or to drink chai with - ping me on
-<a href="https://discord.com/users/chillzontoast" target="_blank">Discord</a>, my
-<a href="https://www.linkedin.com/in/ibinu-jaleel-163000323/" target="_blank">LinkedIn</a>, or if you're living under a rock
-<a href="mailto:ibinujaleel6@gmail.com">Gmail</a>.
-</p>
+I build products, ship them, and then get people to actually use them. Third-year CS student at NIT Calicut, Kerala.
+
+- 💼 Incoming Software Engineering Intern at **Microsoft**, Hyderabad, Summer 2027
+- 📱 Solo developer of **[RecVerse](https://recverseapp.vercel.app)**, the campus app used by 975 NITC students in November 2026
+- 🎪 Tech co-head of **[Tathva '26](https://tathva.org)**, NIT Calicut's annual fest
+
+## Things I've built
+
+### [RecVerse](https://recverseapp.vercel.app)
+One app for everything an NITC student needs: mess menu, timetable, attendance, buses, marketplace, campus WiFi auto-login and more. It went from 47 to 975 monthly users in five months on ₹330 of posters. The whole backend runs on one small server.
+
+`Flutter` `Supabase` `PostgreSQL` `Deno` `Next.js`
+
+### [INFLORÉ '27](https://inflore.rajagiri.edu)
+Website and backend for a management fest at Rajagiri, Kochi, with Google sign-in, payments, live results and an admin dashboard. Backed by 78 automated tests.
+
+`Node.js` `Express` `Prisma` `PostgreSQL` `Docker`
+
+### [HungryLens](https://github.com/ChillzonToast/HungryLens)
+Take a photo of your fridge, get three recipes. A YOLO model spots the ingredients and an LLM writes the recipes. There's also a [mobile version](https://github.com/ChillzonToast/HungryLens-mobile) that can detect ingredients on the device.
+
+`Python` `Flask` `YOLO` `Flutter`
+
+### [RelayPoint](https://github.com/Binary-Boys-NITC/RelayPoint)
+Event management for NITC, made to replace poster spam in WhatsApp groups. Won **Best Rookie Entry** at Code.INIT() 2025 with team Binary Boys.
+
+`Python` `SQLAlchemy` `JavaScript`
+
+**More:** [plumTorrent](https://github.com/ChillzonToast/plumTorrent), a BitTorrent client for Android · [LANShare](https://github.com/ChillzonToast/LANShare), peer-to-peer file sharing over LAN · [nitc-chatbot](https://github.com/ChillzonToast/nitc-chatbot), answers questions from the FOSSCell wiki · [River Island Farmstay](https://keralafarmstay.com), a client site built with Astro
+
+## What I work with
+
+**Languages:** Python, TypeScript, JavaScript, Dart, Kotlin, C<br>
+**Backend:** FastAPI, Flask, Node.js, Express, PostgreSQL, Supabase, Redis<br>
+**Frontend and mobile:** React, Next.js, Tailwind CSS, Flutter<br>
+**Infra:** Docker, Linux (NixOS, btw), Nginx, Cloudflare, Grafana
+
+## Say hi
+
+If you're looking for a chill guy with genuine interest in development, or to drink chai with, ping me on [LinkedIn](https://www.linkedin.com/in/ibinu-jaleel-163000323/), [Discord](https://discord.com/users/chillzontoast) or [Gmail](mailto:ibinujaleel6@gmail.com).
