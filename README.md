@@ -57,4 +57,4 @@ Made with team Binary Boys to replace poster spam in campus WhatsApp groups.
 
 ## Say hi
 
-If you're looking for a chill guy with genuine interest in development, or to drink chai with, ping me on [LinkedIn](https://www.linkedin.com/in/ibinu-jaleel-163000323/), [Discord](https://discord.com/users/chillzontoast) or [Gmail](mailto:ibinujaleel6@gmail.com).
+If you're looking for a chill guy with genuine interest in development, or to drink chai with, ping me on [LinkedIn](https://www.linkedin.com/in/ibinu-jaleel-163000323/), [Discord](https://discord.com/users/chillzontoast) or [Email](mailto:ibinu_b240197cs@nitc.ac.in).
