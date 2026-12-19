@@ -2,6 +2,8 @@
   <img src="assets/banner.svg" alt="Ibinu Jaleel. I build products, ship them, and get people to use them." width="100%">
 </p>
 
+<p align="center"><b>Portfolio:</b> <a href="https://ibinu.pages.dev">ibinu.pages.dev</a>, with videos of my projects</p>
+
 ## About me
 
 I'm Ibinu, a third-year CS student at **NIT Calicut**, Kerala. I like taking an idea all the way: building it, running it, and finding the people who'll use it.
@@ -57,4 +59,4 @@ Made with team Binary Boys to replace poster spam in campus WhatsApp groups.
 
 ## Say hi
 
-If you're looking for a chill guy with genuine interest in development, or to drink chai with, ping me on [LinkedIn](https://www.linkedin.com/in/ibinu-jaleel-163000323/), [Discord](https://discord.com/users/chillzontoast) or [Email](mailto:ibinu_b240197cs@nitc.ac.in).
+See my work at [ibinu.pages.dev](https://ibinu.pages.dev). If you're looking for a chill guy with genuine interest in development, or to drink chai with, ping me on [LinkedIn](https://www.linkedin.com/in/ibinu-jaleel-163000323/), [Discord](https://discord.com/users/chillzontoast) or [Email](mailto:ibinu_b240197cs@nitc.ac.in).
