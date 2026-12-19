@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ibinu Jaleel. I build products, ship them, and get people to use them." width="100%">
+  <img src="assets/banner.svg" alt="Ibinu Jaleel. Making everyday life easier, one app at a time." width="100%">
 </p>
 
 <p align="center"><b>Portfolio:</b> <a href="https://ibinu.pages.dev">ibinu.pages.dev</a>, with videos of my projects</p>
